@@ -1,0 +1,8 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local waypoints = {} -- suppose que tes waypoints sont déjà ajoutés ici
+
+if #waypoints > 0 and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+    player.Character.HumanoidRootPart.CFrame = CFrame.new(waypoints[#waypoints])
+end
